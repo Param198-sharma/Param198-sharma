@@ -14,18 +14,18 @@
   </g>
 
   <rect x="30" y="62" width="860" height="12" rx="3" fill="#1e293b"/>
-  <rect x="30" y="62" width="741" height="12" fill="#e2b170" rx="2"/>
-    <rect x="771" y="62" width="60" height="12" fill="#3178c6" rx="2"/>
+  <rect x="30" y="62" width="737" height="12" fill="#e2b170" rx="2"/>
+    <rect x="767" y="62" width="64" height="12" fill="#3178c6" rx="2"/>
     <rect x="831" y="62" width="47" height="12" fill="#e34c26" rx="2"/>
     <rect x="878" y="62" width="9" height="12" fill="#38bdf8" rx="2"/>
     <rect x="887" y="62" width="4" height="12" fill="#e2b170" rx="2"/>
 
   <g>
-    <path d="M 120.0 60.0 A 66 66 0 1 1 69.55989557008871 83.43480453352007 L 86.37326371339248 97.62320302234671 A 44 44 0 1 0 120.0 82.0 Z" fill="#e2b170" stroke="#0a0f1d" stroke-width="2"/>
-    <path d="M 69.55989557008871 83.43480453352007 A 66 66 0 0 1 92.36027471871896 66.06632343685803 L 101.57351647914597 86.04421562457202 A 44 44 0 0 0 86.37326371339248 97.62320302234671 Z" fill="#3178c6" stroke="#0a0f1d" stroke-width="2"/>
-    <path d="M 92.36027471871896 66.06632343685803 A 66 66 0 0 1 114.08615122796107 60.265485529278806 L 116.05743415197405 82.17699035285254 A 44 44 0 0 0 101.57351647914597 86.04421562457202 Z" fill="#e34c26" stroke="#0a0f1d" stroke-width="2"/>
-    <path d="M 114.08615122796107 60.265485529278806 A 66 66 0 0 1 118.31641451249298 60.021476676828726 L 118.87760967499531 82.01431778455247 A 44 44 0 0 0 116.05743415197405 82.17699035285254 Z" fill="#38bdf8" stroke="#0a0f1d" stroke-width="2"/>
-    <path d="M 118.31641451249298 60.021476676828726 A 66 66 0 0 1 119.70586781574133 60.00065541038924 L 119.80391187716089 82.0004369402595 A 44 44 0 0 0 118.87760967499531 82.01431778455247 Z" fill="#e2b170" stroke="#0a0f1d" stroke-width="2"/>
+    <path d="M 120.0 60.0 A 66 66 0 1 1 68.35428005972605 84.90596622560898 L 85.56952003981738 98.60397748373931 A 44 44 0 1 0 120.0 82.0 Z" fill="#e2b170" stroke="#0a0f1d" stroke-width="2"/>
+    <path d="M 68.35428005972605 84.90596622560898 A 66 66 0 0 1 92.48150642016222 66.01056333739726 L 101.65433761344147 86.0070422249315 A 44 44 0 0 0 85.56952003981738 98.60397748373931 Z" fill="#3178c6" stroke="#0a0f1d" stroke-width="2"/>
+    <path d="M 92.48150642016222 66.01056333739726 A 66 66 0 0 1 114.09865579696522 60.264361746482535 L 116.06577053131014 82.1762411643217 A 44 44 0 0 0 101.65433761344147 86.0070422249315 Z" fill="#e34c26" stroke="#0a0f1d" stroke-width="2"/>
+    <path d="M 114.09865579696522 60.264361746482535 A 66 66 0 0 1 118.3063011506209 60.02173551685668 L 118.87086743374726 82.01449034457112 A 44 44 0 0 0 116.06577053131014 82.1762411643217 Z" fill="#38bdf8" stroke="#0a0f1d" stroke-width="2"/>
+    <path d="M 118.3063011506209 60.02173551685668 A 66 66 0 0 1 119.688317364965 60.00073595914105 L 119.79221157664334 82.00049063942737 A 44 44 0 0 0 118.87086743374726 82.01449034457112 Z" fill="#e2b170" stroke="#0a0f1d" stroke-width="2"/>
     <circle cx="120" cy="126" r="36" fill="#0a0f1d"/>
     <text x="120" y="124" text-anchor="middle" font-family="'SF Mono', Consolas, monospace" font-size="10" font-weight="700" fill="#e2b170">LANG</text>
     <text x="120" y="138" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9" fill="#94a3b8">DISTRIBUTION</text>
@@ -35,7 +35,7 @@
         <g transform="translate(240, 96)">
           <circle cx="8" cy="8" r="5" fill="#e2b170"/>
           <text x="24" y="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">JavaScript</text>
-          <text x="140" y="12" font-family="'SF Mono', Consolas, monospace" font-size="13" font-weight="700" fill="#e2b170">86.2%</text>
+          <text x="140" y="12" font-family="'SF Mono', Consolas, monospace" font-size="13" font-weight="700" fill="#e2b170">85.7%</text>
           <text x="210" y="12" font-family="'SF Mono', Consolas, monospace" font-size="11" fill="#64748b">(17.19 MB)</text>
         </g>
         
@@ -43,8 +43,8 @@
         <g transform="translate(240, 128)">
           <circle cx="8" cy="8" r="5" fill="#3178c6"/>
           <text x="24" y="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">TypeScript</text>
-          <text x="140" y="12" font-family="'SF Mono', Consolas, monospace" font-size="13" font-weight="700" fill="#e2b170">7.0%</text>
-          <text x="210" y="12" font-family="'SF Mono', Consolas, monospace" font-size="11" fill="#64748b">(1.39 MB)</text>
+          <text x="140" y="12" font-family="'SF Mono', Consolas, monospace" font-size="13" font-weight="700" fill="#e2b170">7.5%</text>
+          <text x="210" y="12" font-family="'SF Mono', Consolas, monospace" font-size="11" fill="#64748b">(1.50 MB)</text>
         </g>
         
     
