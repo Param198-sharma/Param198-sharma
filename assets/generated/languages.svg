@@ -21,11 +21,11 @@
     <rect x="887" y="62" width="4" height="12" fill="#e2b170" rx="2"/>
 
   <g>
-    <path d="M 120.0 60.0 A 66 66 0 1 1 68.35428005972605 84.90596622560898 L 85.56952003981738 98.60397748373931 A 44 44 0 1 0 120.0 82.0 Z" fill="#e2b170" stroke="#0a0f1d" stroke-width="2"/>
-    <path d="M 68.35428005972605 84.90596622560898 A 66 66 0 0 1 92.48150642016222 66.01056333739726 L 101.65433761344147 86.0070422249315 A 44 44 0 0 0 85.56952003981738 98.60397748373931 Z" fill="#3178c6" stroke="#0a0f1d" stroke-width="2"/>
-    <path d="M 92.48150642016222 66.01056333739726 A 66 66 0 0 1 114.09865579696522 60.264361746482535 L 116.06577053131014 82.1762411643217 A 44 44 0 0 0 101.65433761344147 86.0070422249315 Z" fill="#e34c26" stroke="#0a0f1d" stroke-width="2"/>
-    <path d="M 114.09865579696522 60.264361746482535 A 66 66 0 0 1 118.3063011506209 60.02173551685668 L 118.87086743374726 82.01449034457112 A 44 44 0 0 0 116.06577053131014 82.1762411643217 Z" fill="#38bdf8" stroke="#0a0f1d" stroke-width="2"/>
-    <path d="M 118.3063011506209 60.02173551685668 A 66 66 0 0 1 119.688317364965 60.00073595914105 L 119.79221157664334 82.00049063942737 A 44 44 0 0 0 118.87086743374726 82.01449034457112 Z" fill="#e2b170" stroke="#0a0f1d" stroke-width="2"/>
+    <path d="M 120.0 60.0 A 66 66 0 1 1 68.3436046612561 84.9193863165678 L 85.56240310750405 98.6129242110452 A 44 44 0 1 0 120.0 82.0 Z" fill="#e2b170" stroke="#0a0f1d" stroke-width="2"/>
+    <path d="M 68.3436046612561 84.9193863165678 A 66 66 0 0 1 92.46456445396677 66.0183378915668 L 101.64304296931118 86.01222526104453 A 44 44 0 0 0 85.56240310750405 98.6129242110452 Z" fill="#3178c6" stroke="#0a0f1d" stroke-width="2"/>
+    <path d="M 92.46456445396677 66.0183378915668 A 66 66 0 0 1 114.0790098523881 60.26612839888493 L 116.05267323492541 82.17741893258994 A 44 44 0 0 0 101.64304296931118 86.01222526104453 Z" fill="#e34c26" stroke="#0a0f1d" stroke-width="2"/>
+    <path d="M 114.0790098523881 60.26612839888493 A 66 66 0 0 1 118.28637916721334 60.02224993498612 L 118.85758611147556 82.01483328999075 A 44 44 0 0 0 116.05267323492541 82.17741893258994 Z" fill="#38bdf8" stroke="#0a0f1d" stroke-width="2"/>
+    <path d="M 118.28637916721334 60.02224993498612 A 66 66 0 0 1 119.68833240471037 60.000735888117305 L 119.79222160314025 82.00049059207821 A 44 44 0 0 0 118.85758611147556 82.01483328999075 Z" fill="#e2b170" stroke="#0a0f1d" stroke-width="2"/>
     <circle cx="120" cy="126" r="36" fill="#0a0f1d"/>
     <text x="120" y="124" text-anchor="middle" font-family="'SF Mono', Consolas, monospace" font-size="10" font-weight="700" fill="#e2b170">LANG</text>
     <text x="120" y="138" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="9" fill="#94a3b8">DISTRIBUTION</text>
@@ -68,7 +68,7 @@
           <circle cx="8" cy="8" r="5" fill="#e2b170"/>
           <text x="24" y="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" fill="#e2e8f0">C++</text>
           <text x="140" y="12" font-family="'SF Mono', Consolas, monospace" font-size="13" font-weight="700" fill="#e2b170">0.3%</text>
-          <text x="210" y="12" font-family="'SF Mono', Consolas, monospace" font-size="11" fill="#64748b">(68.5 KB)</text>
+          <text x="210" y="12" font-family="'SF Mono', Consolas, monospace" font-size="11" fill="#64748b">(69.5 KB)</text>
         </g>
         
 </svg>
